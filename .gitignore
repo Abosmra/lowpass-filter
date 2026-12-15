@@ -1,0 +1,22 @@
+# build output
+bin/
+*.exe
+*.obj
+*.pdb
+
+# program output
+output/
+
+# large generated test images (recreate with: python tests/make_images.py)
+images/large_6000x4000.png
+images/gray_6000x4000.png
+
+# course files not needed by the code
+HPC_ProjectTemplate/
+*.pdf
+
+# editor / OS
+.vs/
+.vscode/
+__pycache__/
+Thumbs.db
