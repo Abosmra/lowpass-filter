@@ -5,7 +5,7 @@ $mpiInc = "C:\Program Files (x86)\Microsoft SDKs\MPI\Include"
 $mpiLib = "C:\Program Files (x86)\Microsoft SDKs\MPI\Lib\x64\msmpi.lib"
 $flags  = @("-O2", "-std=c++17", "-Wall", "-Wno-unused-function")
 
-New-Item -ItemType Directory -Force "$root\bin" | Out-Null
+New-Item -ItemType Directory -Force "$root\bin", "$root\output" | Out-Null
 
 Write-Host "Building sequential..."
 g++ @flags "$root\src\sequential.cpp" -o "$root\bin\sequential.exe"

@@ -16,6 +16,7 @@ third_party/       stb_image / stb_image_write (public-domain PNG/JPG I/O)
 images/            input images
 tests/verify.py    checks every version against an independent NumPy reference
 tests/benchmark.py times every version, writes output/benchmark.csv
+results/           measured times used in the report
 build.ps1          builds bin/sequential.exe, bin/openmp.exe, bin/mpi.exe
 ```
 
